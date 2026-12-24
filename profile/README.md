@@ -21,6 +21,5 @@ This GitHub organization has no public source code or downloads. VALTYN is only 
 - TikTok: https://www.tiktok.com/@valtynapp
 - Instagram: https://www.instagram.com/valtynapp/
 - Facebook: https://www.facebook.com/valtynapp
-- Wikidata: https://www.wikidata.org/wiki/Q142873693
 
 Contact: info@valtyn.app
